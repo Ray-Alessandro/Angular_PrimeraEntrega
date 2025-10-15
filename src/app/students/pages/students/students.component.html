@@ -1,0 +1,4 @@
+<h2 appFontSize color="green"> Lista de Estudiantes </h2>
+
+<app-student-list [studentList]="studentList"></app-student-list>
+<app-add-student-form (sendStudent)="onAddStudent($event)" ></app-add-student-form>

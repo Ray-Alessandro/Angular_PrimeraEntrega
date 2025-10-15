@@ -1,0 +1,18 @@
+.table-container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+::ng-deep .filtro {
+    display: block !important;
+    width: 75% !important;
+    margin: 0 auto !important;
+}
+
+::ng-deep .center-row {
+    text-align: center !important;
+}
+
+::ng-deep .mat-sort-header-container {
+    justify-content: center !important;
+}

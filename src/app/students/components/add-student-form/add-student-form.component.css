@@ -1,0 +1,10 @@
+.add-student-container{
+    text-align: center;
+}
+.add-student-form{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: 0 auto;
+    gap: 10px;
+}
